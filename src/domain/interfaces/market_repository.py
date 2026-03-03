@@ -1,0 +1,6 @@
+from typing import Protocol
+from src.domain.entities.market import Price, OHLCV
+
+class IMarketRepository(Protocol):
+    def get_price(self, symbol: str) -> Price: ...
+    def get_ohlcv(self, symbol: str, interval: str, limit: int) -> list[OHLCV]: ...

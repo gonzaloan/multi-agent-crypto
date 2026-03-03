@@ -1,0 +1,21 @@
+from dataclasses import dataclass
+from datetime import datetime
+
+@dataclass(frozen=True)
+class Price:
+    symbol: str
+    value: float
+    timestamp: datetime
+
+@dataclass(frozen=True)
+class OHLCV:
+    symbol: str
+    timestamp: datetime
+    open: float
+    high: float
+    low: float
+    close: float
+    volume: float
+
+
+
